@@ -1,0 +1,2068 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=yes" />
+    <title>Новости Севастополя, Крыма и России сегодня</title>  
+    <meta name="description" content="Новостной сайт Севастополя и Крыма. Информационно - новостной портал Севастополя. СМИ Севастополя. Новости">
+	<meta name="keywords" content="">
+	<link rel="shortcut icon" href="https://ruinformer.com/favicon.ico" type="image/x-icon">
+    <link rel="canonical" href="https://ruinformer.com/">
+    <link rel="stylesheet" href="https://ruinformer.com/application/maxsite/templates/newsinfo/css/normalize.css">
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://ruinformer.com/application/maxsite/templates/newsinfo/jquery/jquery.min.js"></script>
+    <script src="https://ruinformer.com/application/maxsite/templates/newsinfo/js/js.js" async></script>
+
+    
+    <meta name="twitter:card" content="summary_large_image" />	
+    <meta name="twitter:site" content="@ruinformer" />
+    <meta name="twitter:title" content="Новостной сайт Севастополя и Крыма Информер" />
+    <meta name="twitter:description" content="Информер - новости Севастополя, Крыма, России и мира. Аналитика, скандалы, происшествия, события, дтп, погода." />
+    <meta name="twitter:image" content="https://ruinformer.com/uploads/logo/biglogo.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Новостной сайт Севастополя и Крыма Информер" />
+    <meta property="og:description" content="Информер - новости Севастополя, Крыма, России и мира. Аналитика, скандалы, происшествия, события, дтп, погода" />
+    <meta property="og:url" content="https://ruinformer.com" />
+    <meta property="og:image" content="https://ruinformer.com/uploads/logo/biglogo.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="600" />
+    <link rel="image_src" href="https://ruinformer.com/uploads/logo/biglogo.png"/>
+    
+
+
+
+
+</head>
+<body>
+    
+    <div class="wrapper">
+
+
+        <!-- header -->
+
+        <header class="header" id="header">
+                    <div class="container header__container">
+                    <!-- new header-->
+
+                    
+                        <div class="header__col-3">
+                            <div class="icons">
+                                    <div class="search header__search">
+                                        <a class="serch_button" href=""></a>
+                                    </div>
+                                    <div class="society header__society modify__header_society">
+                                        <a href="https://dzen.ru/informer" target="_blank" class="dzn"></a>
+                                        <a href="https://t.me/ruinformer" target="_blank" class="tlgr"></a>
+                                        <a href="https://ruinformer.com/feed" class="rss"></a>
+                                    </div>
+                                    <div id="search_form" class="not-active">
+                                                <form name="f_search" method="post">
+                                                    
+                                                    <div class=""><input type="search" name="s" placeholder="Что ищем?"></div>
+                                                    <div class="fbutton search_form__button"><button type="submit" onclick="subm()">Искать</button></div>
+                                                </form>
+
+                                                <div class="search search_form__close">
+                                                        <span class="serch_button">Закрыть Х</span>
+                                                </div>
+                                    </div>
+                                    
+                            
+                            </div><!-- left -->
+                            <div><!-- center -->
+                                <img src="https://ruinformer.com/application/maxsite/templates/newsinfo/images/informer.svg" width="400" id="logo">
+                            </div>
+                            <div><!-- right -->
+                                <div class="zag-2">
+                                    <a class="button" href="https://ruinformer.com/page/reklama-na-sajte">реклама на сайте</a>
+                                </div>
+                            </div>
+                        </div>
+                                
+                    
+                        <div class="navclass">				
+                            <nav class="nav header__nav">
+                                <ul>
+                                                    <li><a class="link link__nav" href="https://ruinformer.com/acsents">Акценты</a></li>
+                                                    <li><a class="link link__nav" href="https://ruinformer.com/category/intervju">Интервью</a></li>
+                                                    <li><a class="link link__nav active" href="https://ruinformer.com/category/ekonomika">Экономика</a></li>
+                                                    <li><a class="link link__nav" href="https://ruinformer.com/category/nedvizhimost">Недвижимость</a></li>
+                                                    <li><a class="link link__nav" href="https://ruinformer.com/category/politika">Политика</a></li>
+                                                    <li><a class="link link__nav" href="https://ruinformer.com/category/business">Бизнес</a></li>
+                                                    <li><a class="link link__nav" href="https://ruinformer.com/category/turizm">Туризм</a></li>
+                                </ul>
+                            </nav>
+
+                            <div class="btn-list header__btn-list"> 
+                                <div class="close_button">•••</div>
+                            </div>
+                            
+                            
+                            
+                            
+                            
+                            
+                            
+                            <!-- dropdown list and mobile -->
+                                <div id="dropdown" class="dropdown header__dropdown not-active">
+
+                                    <div class="container mobile__container">
+                                    <div class="header-mobile">
+                                        <div class="logo header__logo header__col-1"></div>
+
+                                        <div class="dropdown__close">
+                                        <div class="close_button">Закрыть Х</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <nav>
+                                            <ul class="dropdown__ferst">
+                                                <li><a class="link link__nav" href="https://ruinformer.com/acsents">Акценты</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/intervju">Интервью</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/ekonomika">Экономика</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/nedvizhimost">Недвижимость</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/politika">Политика</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/business">Бизнес</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/turizm">Туризм</a></li>
+                                            </ul>
+                                            <ul class="dropdown__two">
+                                                <li><a class="link link__nav" href="https://ruinformer.com/acsents">Акценты</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/important">Важное</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/day">Картина дня</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/tag/%D0%A1%D0%B5%D0%B2%D0%B0%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C">Севастополь</a></li>										
+                                                <li><a class="link link__nav" href="https://ruinformer.com/tag/%D0%9A%D1%80%D1%8B%D0%BC">Крым</a></li>
+                                                
+                                                
+                                                
+
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/mysli-vsluh">Мнение автора</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/restorannyj-kritik">Ресторанный критик</a></li>
+
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/sport">Спорт</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/kultura">Культура</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/obshhestvo">Общество</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/medicina">Здоровье</a></li>                                        
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/ekologija">Экология</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/zhkh">ЖКХ</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/flot">Флот</a></li>
+
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/probe">Расследования</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/skandaly">Скандалы</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/prestupnost">Преступность</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/analitika">Аналитика</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/tolko-fakty">Только факты</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/interesnoe">Интересное</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/sluhi">Слухи</a></li>
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/matushka-rossija">Матушка Россия</a></li>                                
+                                                <li><a class="link link__nav" href="https://ruinformer.com/category/istory">История</a></li>
+                                            </ul>
+                                        </nav>
+
+                                    <div class="col footer__col-1">
+                                            <ul class="footer__list">
+                                                <li class="phone">+7(978) 082 28 83</li>
+                                                <li class="mail">ruinformer@inbox.ru</li>
+                                                <li><div class="close_button">Закрыть Х</div></li>
+                                            </ul>
+                                        </div>
+
+                                </div>
+
+                                </div>
+                                <!-- end dropdown end mobile -->
+                        </div>
+                            
+                    <!-- end new header--> 
+                </div>	
+        </header>
+<!--***************************************************-->
+
+
+<div class="container top_container">
+
+<!-- Заголовок-ссылка раздела -->
+  <h2 class="section-heading">
+    <a href="#" class="section-heading__link">Акценты</a>
+  </h2>
+
+    <section class="news-two">
+  
+    <!-- Карточка 1 -->
+    <article class="news-two__card">
+        <a href="#" class="news-two__pic">
+        <img src="09b93a1f-4ab0-4ffa-8cf5-c28bafd89d78.jpg" alt="Недвижимость">
+        </a>
+        <div class="news-two__body">
+        <div class="news-two__top">
+            <a href="#" class="news-two__cat">Недвижимость</a>
+            <h3 class="news-two__title">
+            <a href="#">Российские арендодатели в панике: с 1 ноября платформы начнут сливать данные в налоговую</a>
+            </h3>
+        </div>
+        <div class="news-two__meta">
+            <span class="news-two__date">11:22 11.22.2026</span>
+            <span class="news-two__views">1122</span>
+        </div>
+        </div>
+    </article>
+
+    <!-- Карточка 2 -->
+    <article class="news-two__card">
+        <a href="#" class="news-two__pic">
+        <img src="ece46cda-c011-4a24-99e8-fab2ff6216da.jpg" alt="Общество">
+        </a>
+        <div class="news-two__body">
+        <div class="news-two__top">
+            <a href="#" class="news-two__cat">Общество</a>
+            <h3 class="news-two__title">
+            <a href="#">«Пальмовое масло как детское питание»: пока депутаты спорят о налогах, что на самом деле едят дети в Севастополе?</a>
+            </h3>
+        </div>
+        <div class="news-two__meta">
+            <span class="news-two__date">11:22 11.22.2026</span>
+            <span class="news-two__views">1122</span>
+        </div>
+        </div>
+    </article>
+
+    </section>
+
+
+  <section class="news-four">
+
+    <!-- Карточка 1 -->
+    <article class="news-four__card">
+      <a href="#" class="news-four__pic">
+        <img src="image1.jpg" alt="Недвижимость">
+      </a>
+      <div class="news-four__body">
+        <div class="news-four__top">
+          <a href="#" class="news-four__cat">Недвижимость</a>
+          <h3 class="news-four__title"><a href="#">Заголовок новости в сфере недвижимости</a></h3>
+        </div>
+        <div class="news-four__meta">
+          <span class="news-four__date">23.11.2026 11:45</span>
+          <span class="news-four__views">3608</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Карточка 2 -->
+    <article class="news-four__card">
+      <a href="#" class="news-four__pic">
+        <img src="image2.jpg" alt="Экономика">
+      </a>
+      <div class="news-four__body">
+        <div class="news-four__top">
+          <a href="#" class="news-four__cat">Экономика</a>
+          <h3 class="news-four__title"><a href="#">Заголовок экономической новости</a></h3>
+        </div>
+        <div class="news-four__meta">
+          <span class="news-four__date">23.11.2026 11:35</span>
+          <span class="news-four__views">3683</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Карточка 3 -->
+    <article class="news-four__card">
+      <a href="#" class="news-four__pic">
+        <img src="image3.jpg" alt="Только факты">
+      </a>
+      <div class="news-four__body">
+        <div class="news-four__top">
+          <a href="#" class="news-four__cat">Только факты</a>
+          <h3 class="news-four__title"><a href="#">Информационный заголовок происшествий</a></h3>
+        </div>
+        <div class="news-four__meta">
+          <span class="news-four__date">23.11.2026 11:31</span>
+          <span class="news-four__views">3867</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Карточка 4 -->
+    <article class="news-four__card">
+      <a href="#" class="news-four__pic">
+        <img src="image4.jpg" alt="Туризм">
+      </a>
+      <div class="news-four__body">
+        <div class="news-four__top">
+          <a href="#" class="news-four__cat">Туризм</a>
+          <h3 class="news-four__title"><a href="#">Заголовок материала о туризме</a></h3>
+        </div>
+        <div class="news-four__meta">
+          <span class="news-four__date">21.11.2026 10:40</span>
+          <span class="news-four__views">7934</span>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <!--контекстная реклама-->
+  <div>
+    
+<!-- НАЧАЛО: Временный рекламный блок с реальными фото (вырезать позже целиком) -->
+<style>
+  .temp-context-ad {
+    width: 100%;
+    margin-bottom: 30px; /* Отступ как у остальных блоков на странице */
+    padding: 15px;
+    background: #ffffff;
+    border: 1px solid #ececec;
+    border-radius: 14px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    box-sizing: border-box;
+    text-align: center;
+  }
+
+  .temp-context-ad__label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 11px;
+    line-height: 1;
+    color: #999999;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .temp-context-ad__link {
+    position: relative;
+    display: block;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #f3f4f6;
+  }
+
+  .temp-context-ad__img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1100 / 160; /* Широкие пропорции для десктопа */
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+
+  .temp-context-ad__link:hover .temp-context-ad__img {
+    transform: scale(1.01);
+  }
+
+  /* Надёжная подстраховка текстом, если нет интернета для загрузки фото */
+  .temp-context-ad__fallback {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.35);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    pointer-events: none;
+  }
+
+  /* Адаптация под мобильные устройства (повторяет стиль вашего сайта) */
+  @media (max-width: 600px) {
+    .temp-context-ad {
+      border-radius: 0;
+      border-left: none;
+      border-right: none;
+      padding: 12px 15px;
+    }
+
+    .temp-context-ad__img {
+      aspect-ratio: 16 / 6; /* Более высокая пропорция для экрана смартфона */
+    }
+
+    .temp-context-ad__fallback {
+      font-size: 13px;
+    }
+  }
+</style>
+
+<div class="temp-context-ad">
+  <span class="temp-context-ad__label">Реклама</span>
+  <a href="#" class="temp-context-ad__link" target="_blank" rel="nofollow noopener">
+    <picture>
+      <!-- Картинка для телефонов (до 600px) -->
+      <source 
+        media="(max-width: 600px)" 
+        srcset="https://unsplash.com"
+      >
+      <!-- Широкая панорамная картинка для компьютеров и планшетов -->
+      <img 
+        class="temp-context-ad__img" 
+        src="https://unsplash.com" 
+        alt="Рекламный баннер"
+      >
+    </picture>
+    <span class="temp-context-ad__fallback">Место под контекстную рекламу (1100×160)</span>
+  </a>
+</div>
+<!-- КОНЕЦ: Временный рекламный блок -->
+
+  </div>
+  <!-- конец контектстная реклама -->
+</div>
+
+
+
+
+
+<div class="container">
+  <section class="grid-layout">
+    
+ 
+
+    <!-- ПЕРВАЯ СТРОКА: Левая объединённая ячейка (столбцы 1–3) + Правая ячейка 4 (столбец 4) -->
+    <div class="grid-layout__merged-top-left">
+    <!-- Заголовок-ссылка раздела -->
+        <h2 class="section-heading">
+            <a href="#" class="section-heading__link">Важное</a>
+        </h2>
+    </div>
+    <div class="grid-layout__item grid-layout__item--transparent grid-layout__item--fourth">
+        <!-- Заголовок-ссылка раздела -->
+        <h2 class="section-heading">
+            <a href="#" class="section-heading__link">Самое читаемое</a>
+        </h2>
+    </div>
+
+    <!-- Остальные 62 обычные ячейки с белым фоном -->
+    <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+        <div class="grid-layout__item news-mini">
+        <div class="news-mini__top">
+            <a href="#" class="news-mini__cat">Недвижимость</a>
+            <h3 class="news-mini__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+            </h3>
+        </div>
+        <div class="news-mini__meta">
+            <span class="news-mini__date">11:22 11.22.2026</span>
+            <span class="news-mini__views">1122</span>
+        </div>
+    </div>
+
+
+<!-- 1. Правый верхний столбец (4-й столбец, строки 2–11) — ЛЕНТА «САМОЕ ЧИТАЕМОЕ» -->
+<aside class="grid-layout__merged-right most-read">
+  <div class="most-read__scroll">
+    <ul class="most-read__list">
+
+      <li class="most-read__item">
+        <h3 class="most-read__title">
+          <a href="#">Крымский туризм перешел от реакции на шоки к управлению</a>
+        </h3>
+        <div class="most-read__meta">
+          <span class="most-read__date">11:22 11.22.2026</span>
+          <span class="most-read__views">1122</span>
+        </div>
+      </li>
+
+      <li class="most-read__item">
+        <h3 class="most-read__title">
+          <a href="#">Крымский туризм перешел от реакции на шоки к управлению управление ватное у нас я вам скажу</a>
+        </h3>
+        <div class="most-read__meta">
+          <span class="most-read__date">11:22 11.22.2026</span>
+          <span class="most-read__views">1122</span>
+        </div>
+      </li>
+
+      <li class="most-read__item">
+        <h3 class="most-read__title">
+          <a href="#">Российские арендодатели в панике: с 1 ноября платформы начнут сливать данные в налоговую</a>
+        </h3>
+        <div class="most-read__meta">
+          <span class="most-read__date">10:45 11.22.2026</span>
+          <span class="most-read__views">2450</span>
+        </div>
+      </li>
+
+      <li class="most-read__item">
+        <h3 class="most-read__title">
+          <a href="#">Что на самом деле происходит на рынке первичного жилья в Севастополе этой осенью</a>
+        </h3>
+        <div class="most-read__meta">
+          <span class="most-read__date">10:15 11.22.2026</span>
+          <span class="most-read__views">1890</span>
+        </div>
+      </li>
+
+      <li class="most-read__item">
+        <h3 class="most-read__title">
+          <a href="#">Что на самом деле происходит на рынке первичного жилья в Севастополе этой осенью</a>
+        </h3>
+        <div class="most-read__meta">
+          <span class="most-read__date">10:15 11.22.2026</span>
+          <span class="most-read__views">1890</span>
+        </div>
+      </li>
+
+      <li class="most-read__item">
+        <h3 class="most-read__title">
+          <a href="#">Что на самом деле происходит на рынке первичного жилья в Севастополе этой осенью</a>
+        </h3>
+        <div class="most-read__meta">
+          <span class="most-read__date">10:15 11.22.2026</span>
+          <span class="most-read__views">1890</span>
+        </div>
+      </li>
+
+      <li class="most-read__item">
+        <h3 class="most-read__title">
+          <a href="#">Что на самом деле происходит на рынке первичного жилья в Севастополе этой осенью</a>
+        </h3>
+        <div class="most-read__meta">
+          <span class="most-read__date">10:15 11.22.2026</span>
+          <span class="most-read__views">1890</span>
+        </div>
+      </li>
+
+      <li class="most-read__item">
+        <h3 class="most-read__title">
+          <a href="#">Новые правила благоустройства прибрежной зоны: чего ждать жителям и предпринимателям</a>
+        </h3>
+        <div class="most-read__meta">
+          <span class="most-read__date">09:50 11.22.2026</span>
+          <span class="most-read__views">3104</span>
+        </div>
+      </li>
+
+      <li class="most-read__item">
+        <h3 class="most-read__title">
+          <a href="#">Эксперты оценили перспективы развития транспортной инфраструктуры полуострова</a>
+        </h3>
+        <div class="most-read__meta">
+          <span class="most-read__date">09:12 11.22.2026</span>
+          <span class="most-read__views">945</span>
+        </div>
+      </li>
+
+      <li class="most-read__item">
+        <h3 class="most-read__title">
+          <a href="#">Как изменились цены на базовую продуктовую корзину за прошедший месяц</a>
+        </h3>
+        <div class="most-read__meta">
+          <span class="most-read__date">08:40 11.22.2026</span>
+          <span class="most-read__views">4120</span>
+        </div>
+      </li>
+
+      <li class="most-read__item">
+        <h3 class="most-read__title">
+          <a href="#">Итоги курортного сезона: какие направления выбрали туристы в бархатный сезон</a>
+        </h3>
+        <div class="most-read__meta">
+          <span class="most-read__date">08:05 11.22.2026</span>
+          <span class="most-read__views">1567</span>
+        </div>
+      </li>
+
+      <li class="most-read__item">
+        <h3 class="most-read__title">
+          <a href="#">Власти анонсировали запуск новой программы поддержки малого и среднего бизнеса</a>
+        </h3>
+        <div class="most-read__meta">
+          <span class="most-read__date">07:30 11.22.2026</span>
+          <span class="most-read__views">1280</span>
+        </div>
+      </li>
+
+      <li class="most-read__item">
+        <h3 class="most-read__title">
+          <a href="#">Прогноз погоды на неделю: когда ждать похолодания и первых ночных заморозков</a>
+        </h3>
+        <div class="most-read__meta">
+          <span class="most-read__date">07:00 11.22.2026</span>
+          <span class="most-read__views">5320</span>
+        </div>
+      </li>
+
+      <li class="most-read__item">
+        <h3 class="most-read__title">
+          <a href="#">Обзор главных культурных событий и выставок предстоящих выходных</a>
+        </h3>
+        <div class="most-read__meta">
+          <span class="most-read__date">06:25 11.22.2026</span>
+          <span class="most-read__views">870</span>
+        </div>
+      </li>
+
+      <li class="most-read__item">
+        <h3 class="most-read__title">
+          <a href="#">Как подготовить автомобиль к зимнему сезону: советы автомехаников</a>
+        </h3>
+        <div class="most-read__meta">
+          <span class="most-read__date">06:00 11.22.2026</span>
+          <span class="most-read__views">1490</span>
+        </div>
+      </li>
+
+    </ul>
+  </div>
+</aside>
+
+
+
+    <!-- 2. Левый верхний столбец (1-й столбец, строки 4–6) — БАННЕР-КАРТИНКА -->
+    <div class="grid-layout__merged-left ad-banner">
+        <img src="300x450-2.jpg" alt="Реклама">
+    </div>
+
+    <!-- 3. Центральный блок (2–3 столбцы, строки 9–10) — РЕКЛАМНЫЙ МАТЕРИАЛ -->
+    <article class="grid-layout__merged-center promo-card">
+    <a href="#" class="promo-card__pic">
+        <img src="promo-image.jpg" alt="Рекламный материал">
+    </a>
+    <div class="promo-card__body">
+        <div class="promo-card__top">
+        <div class="promo-card__badge-row">
+            <span class="promo-card__badge">Реклама</span>
+        </div>
+        <h3 class="promo-card__title">
+            <a href="#">Крымский туризм перешел от реакции на шоки к управлению туризм перешел от реакции на шоки к управлению</a>
+        </h3>
+        <p class="promo-card__text">
+            Крымский туризм перешел от реакции на шоки к управлению туризм перешел от реакции на шоки к управлениюк управлению туризм перешел от реакции на шоки к управлению
+        </p>
+        </div>
+        <div class="promo-card__meta">
+        <span class="promo-card__date">11:22 11.22.2026</span>
+        <span class="promo-card__views">1122</span>
+        </div>
+    </div>
+    </article>
+
+    <!-- 4. Горизонтальный блок (все 4 столбца, 12-я строка) — ШИРОКИЙ БАННЕР -->
+    <div class="grid-layout__merged-row12 ad-banner">
+    <img src="800x150-2.jpg" alt="Реклама">
+    </div>
+
+    <!-- 5. Правый нижний блок (4-й столбец, строки 16–17) — ВИДЖЕТ «ЦИФРА» -->
+    <div class="grid-layout__merged-right-bottom digit-widget">
+    <div class="digit-widget__label">ЦИФРА</div>
+    <div class="digit-widget__line"></div>
+    <div class="digit-widget__number">67%</div>
+    <p class="digit-widget__text">
+        Крымский туризм перешел от реакции на шоки к управлению
+    </p>
+    </div>
+
+    <!-- 6. Левый нижний столбец (1-й столбец, строки 16–18) — БАННЕР-КАРТИНКА -->
+    <div class="grid-layout__merged-left-bottom ad-banner">
+    <img src="300x450-3.jpg" alt="Реклама">
+    </div>
+
+    <!-- 7. Горизонтальный блок (все 4 столбца, 21-я строка) -->
+        <!-- НАЧАЛО: Блок 7 — Видеослайдер (все 4 столбца, 21-я строка) -->
+<style>
+  /* Сбрасываем тестовую красную рамку и внутренние поля у row21 */
+  .grid-layout__merged-row21.video-slider-block {
+    position: relative;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    border-radius: 0;
+    min-width: 0; /* Защита от растягивания Grid-колонки */
+  }
+
+  /* Горизонтальная лента с плавной прокруткой и привязкой к карточкам */
+  .video-slider__track {
+    display: flex;
+    gap: 20px; /* Точно как gap в вашей основной сетке */
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none; /* Скрываем скроллбар в Firefox */
+    -ms-overflow-style: none;
+  }
+
+  .video-slider__track::-webkit-scrollbar {
+    display: none; /* Скрываем скроллбар в Chrome/Safari */
+  }
+
+  /* Карточка видео: на десктопе ровно 4 штуки в ряд */
+  .video-slider__card {
+    position: relative;
+    flex: 0 0 calc((100% - 60px) / 4);
+    max-width: calc((100% - 60px) / 4);
+    aspect-ratio: 4 / 3;
+    border-radius: 12px;
+    overflow: hidden;
+    display: block;
+    text-decoration: none;
+    background-color: #1f2937;
+    scroll-snap-align: start;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  }
+
+  .video-slider__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease;
+  }
+
+  .video-slider__card:hover .video-slider__img {
+    transform: scale(1.05);
+  }
+
+  /* Тёмный градиент снизу для читаемости белого текста */
+  .video-slider__overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.05) 35%,
+      rgba(0, 0, 0, 0.85) 100%
+    );
+    pointer-events: none;
+  }
+
+  /* Красная кнопка Play в стиле YouTube по центру */
+  .video-slider__play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 54px;
+    height: 38px;
+    background-color: #e70200;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    pointer-events: none;
+  }
+
+  .video-slider__card:hover .video-slider__play {
+    background-color: #ff1a18;
+    transform: translate(-50%, -50%) scale(1.08);
+  }
+
+  /* Заголовок внизу карточки */
+  .video-slider__title {
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 14px;
+    margin: 0;
+    color: #ffffff;
+    font-size: 13.5px;
+    line-height: 1.3;
+    font-weight: 400;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+    pointer-events: none;
+  }
+
+  /* Белые тонкие стрелки поверх краёв слайдера (как на скриншоте) */
+  .video-slider__btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+    width: 36px;
+    height: 60px;
+    border: none;
+    background: transparent;
+    color: #ffffff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.75));
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+
+  .video-slider__btn:hover {
+    opacity: 0.85;
+    transform: translateY(-50%) scale(1.1);
+  }
+
+  .video-slider__btn--prev {
+    left: 4px;
+  }
+
+  .video-slider__btn--next {
+    right: 4px;
+  }
+
+  /* Адаптив: планшеты (2 карточки в ряд) */
+  @media (max-width: 900px) {
+    .video-slider__card {
+      flex: 0 0 calc((100% - 20px) / 2);
+      max-width: calc((100% - 20px) / 2);
+    }
+  }
+
+  /* Адаптив: смартфоны (1,25 карточки, чтобы было видно продолжение ленты) */
+  @media (max-width: 600px) {
+    .grid-layout__merged-row21.video-slider-block {
+      padding: 0 15px;
+    }
+
+    .video-slider__track {
+      gap: 14px;
+    }
+
+    .video-slider__card {
+      flex: 0 0 82%;
+      max-width: 82%;
+    }
+
+    .video-slider__btn {
+      display: none; /* На телефонах удобнее листать пальцем */
+    }
+  }
+</style>
+
+<div class="grid-layout__merged-row21 video-slider-block" id="videoSliderBlock">
+  <!-- Кнопка «Назад» -->
+  <button class="video-slider__btn video-slider__btn--prev" type="button" aria-label="Назад">
+    <svg width="20" height="36" viewBox="0 0 20 36" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="17 3 3 18 17 33"></polyline>
+    </svg>
+  </button>
+
+  <!-- Лента слайдов (6 карточек для проверки прокрутки) -->
+  <div class="video-slider__track" id="videoSliderTrack">
+    
+    <!-- Слайд 1 -->
+    <a href="#" class="video-slider__card">
+      <img class="video-slider__img" src="photo_2024-05-31_18-22-27.jpg" alt="Видео 1">
+      <div class="video-slider__overlay"></div>
+      <div class="video-slider__play">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#ffffff"><polygon points="6,4 20,12 6,20"></polygon></svg>
+      </div>
+      <h3 class="video-slider__title">Как в ближайшие годы будет развиваться Большая Ялта?</h3>
+    </a>
+
+    <!-- Слайд 2 -->
+    <a href="#" class="video-slider__card">
+      <img class="video-slider__img" src="BingAIGC(78).jpg" alt="Видео 2">
+      <div class="video-slider__overlay"></div>
+      <div class="video-slider__play">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#ffffff"><polygon points="6,4 20,12 6,20"></polygon></svg>
+      </div>
+      <h3 class="video-slider__title">Как в ближайшие годы будет развиваться Большая Ялта?</h3>
+    </a>
+
+    <!-- Слайд 3 -->
+    <a href="#" class="video-slider__card">
+      <img class="video-slider__img" src="photo_2023-09-27_13-20-59.jpg" alt="Видео 3">
+      <div class="video-slider__overlay"></div>
+      <div class="video-slider__play">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#ffffff"><polygon points="6,4 20,12 6,20"></polygon></svg>
+      </div>
+      <h3 class="video-slider__title">Как в ближайшие годы будет развиваться Большая Ялта?</h3>
+    </a>
+
+    <!-- Слайд 4 -->
+    <a href="#" class="video-slider__card">
+      <img class="video-slider__img" src="BingAIGC(79).jpg" alt="Видео 4">
+      <div class="video-slider__overlay"></div>
+      <div class="video-slider__play">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#ffffff"><polygon points="6,4 20,12 6,20"></polygon></svg>
+      </div>
+      <h3 class="video-slider__title">Как в ближайшие годы будет развиваться Большая Ялта?</h3>
+    </a>
+
+    <!-- Слайд 5 (для проверки работы стрелок) -->
+    <a href="#" class="video-slider__card">
+      <img class="video-slider__img" src="c53188c9-4569-4805-9f2e-4ac036c717ed.jpg" alt="Видео 5">
+      <div class="video-slider__overlay"></div>
+      <div class="video-slider__play">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#ffffff"><polygon points="6,4 20,12 6,20"></polygon></svg>
+      </div>
+      <h3 class="video-slider__title">Итоги курортного сезона и планы по благоустройству набережной</h3>
+    </a>
+
+    <!-- Слайд 6 -->
+    <a href="#" class="video-slider__card">
+      <img class="video-slider__img" src="1(11).jpg" alt="Видео 6">
+      <div class="video-slider__overlay"></div>
+      <div class="video-slider__play">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#ffffff"><polygon points="6,4 20,12 6,20"></polygon></svg>
+      </div>
+      <h3 class="video-slider__title">Новые инфраструктурные проекты Севастополя в следующем году</h3>
+    </a>
+
+  </div>
+
+  <!-- Кнопка «Вперёд» -->
+  <button class="video-slider__btn video-slider__btn--next" type="button" aria-label="Вперёд">
+    <svg width="20" height="36" viewBox="0 0 20 36" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="3 3 17 18 3 33"></polyline>
+    </svg>
+  </button>
+</div>
+
+<script>
+  (function () {
+    const block = document.getElementById('videoSliderBlock');
+    if (!block) return;
+    const track = block.querySelector('.video-slider__track');
+    const prevBtn = block.querySelector('.video-slider__btn--prev');
+    const nextBtn = block.querySelector('.video-slider__btn--next');
+
+    function getStep() {
+      const card = track.querySelector('.video-slider__card');
+      return card ? card.offsetWidth + 20 : 280;
+    }
+
+    prevBtn.addEventListener('click', () => {
+      track.scrollBy({ left: -getStep(), behavior: 'smooth' });
+    });
+
+    nextBtn.addEventListener('click', () => {
+      track.scrollBy({ left: getStep(), behavior: 'smooth' });
+    });
+  })();
+</script>
+<!-- КОНЕЦ: Блок 7 — Видеослайдер -->
+
+    <!-- конец 7 блока -->
+
+    <!-- 8. Нижний широкий блок №1 (все 4 столбца, 25-я строка) — КНОПКА «БОЛЬШЕ НОВОСТЕЙ» -->
+    <div class="grid-layout__merged-row25 more-news-box">
+    <a href="#" class="more-news-btn">
+        <span class="more-news-btn__text">больше новостей</span>
+        <!-- Встроенная векторная длинная стрелка вправо -->
+        <svg class="more-news-btn__arrow" width="32" height="16" viewBox="0 0 32 16" fill="none" xmlns="http://w3.org">
+        <path d="M0 8H30M30 8L23 1M30 8L23 15" stroke="currentColor" stroke-width="1.3"/>
+        </svg>
+    </a>
+    </div>
+
+    <!-- 9. Нижний широкий блок №2 (все 4 столбца, 26-я строка) — ПРОМО TELEGRAM -->
+    <div class="grid-layout__merged-row26 tg-banner">
+    <a href="https://t.me" class="tg-banner__link" target="_blank" rel="noopener noreferrer">
+        <div class="tg-banner__icon">
+        <!-- Встроенная векторная иконка Telegram -->
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+            <path d="M19.89 4.53L3.56 10.83C2.45 11.28 2.46 11.9 3.36 12.18L7.55 13.49L17.25 7.37C17.71 7.09 18.13 7.24 17.78 7.55L9.92 14.64H9.91L9.92 14.65L9.63 18.97C10.06 18.97 10.25 18.77 10.49 18.54L12.55 16.54L16.84 19.71C17.63 20.15 18.2 19.92 18.4 18.98L21.22 5.69C21.51 4.53 20.78 4.01 19.89 4.53Z" fill="#ffffff"/>
+        </svg>
+        </div>
+        <div class="tg-banner__content">
+        <div class="tg-banner__title">Подпишитесь на наш Telegram</div>
+        <div class="tg-banner__subtitle">Факты без истерик</div>
+        <div class="tg-banner__handle">@ruinformer</div>
+        </div>
+    </a>
+    </div>
+
+  </section>
+</div>
+
+<!--нижние блоки-->
+<div style="background: #e6e8ec;">
+
+
+
+<div class="container"><br/><br/>
+
+<!-- 11111111111111111 -->
+  <!-- Заголовок-ссылка раздела -->
+  <h2 class="section-heading">
+    <a href="#" class="section-heading__link">Интервью</a>
+  </h2>
+
+  <section class="news-four-desc">
+
+    <!-- Карточка 1 -->
+    <article class="news-four-desc__card">
+      <a href="#" class="news-four-desc__pic">
+        <img src="1-1.jpg" alt="Недвижимость">
+      </a>
+      <div class="news-four-desc__body">
+        <div class="news-four-desc__top">
+          <a href="#" class="news-four-desc__cat">Интервью</a>
+          <h3 class="news-four-desc__title">
+            <a href="#">Заголовок новости в сфере недвижимости</a>
+          </h3>
+          <p class="news-four-desc__text">
+            Краткое описание материала в две или три строки маленьким шрифтом для быстрого ознакомления с сутью статьи.
+          </p>
+        </div>
+        <div class="news-four-desc__meta">
+          <span class="news-four-desc__date">23.11.2026 11:45</span>
+          <span class="news-four-desc__views">3608</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Карточка 2 -->
+    <article class="news-four-desc__card">
+      <a href="#" class="news-four-desc__pic">
+        <img src="1-2.jpg" alt="Экономика">
+      </a>
+      <div class="news-four-desc__body">
+        <div class="news-four-desc__top">
+          <a href="#" class="news-four-desc__cat">Интервью</a>
+          <h3 class="news-four-desc__title">
+            <a href="#">Заголовок экономической новости</a>
+          </h3>
+          <p class="news-four-desc__text">
+            Главное отличие полуострова от материка — в стоимости базовых продуктов и логистических издержках этой осенью.
+          </p>
+        </div>
+        <div class="news-four-desc__meta">
+          <span class="news-four-desc__date">23.11.2026 11:35</span>
+          <span class="news-four-desc__views">3683</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Карточка 3 -->
+    <article class="news-four-desc__card">
+      <a href="#" class="news-four-desc__pic">
+        <img src="1-3.jpg" alt="Только факты">
+      </a>
+      <div class="news-four-desc__body">
+        <div class="news-four-desc__top">
+          <a href="#" class="news-four-desc__cat">Интервью</a>
+          <h3 class="news-four-desc__title">
+            <a href="#">Информационный заголовок происшествий</a>
+          </h3>
+          <p class="news-four-desc__text">
+            Основной нагрузкой для подразделений спасателей за прошедшую неделю стала ликвидация возгораний в жилом секторе.
+          </p>
+        </div>
+        <div class="news-four-desc__meta">
+          <span class="news-four-desc__date">23.11.2026 11:31</span>
+          <span class="news-four-desc__views">3867</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Карточка 4 -->
+    <article class="news-four-desc__card">
+      <a href="#" class="news-four-desc__pic">
+        <img src="1-4.jpg" alt="Туризм">
+      </a>
+      <div class="news-four-desc__body">
+        <div class="news-four-desc__top">
+          <a href="#" class="news-four-desc__cat">Интервью</a>
+          <h3 class="news-four-desc__title">
+            <a href="#">Заголовок материала о туризме</a>
+          </h3>
+          <p class="news-four-desc__text">
+            Как устроена новая программа поддержки гостиничного бизнеса и на какие субсидии могут рассчитывать отельеры.
+          </p>
+        </div>
+        <div class="news-four-desc__meta">
+          <span class="news-four-desc__date">21.11.2026 10:40</span>
+          <span class="news-four-desc__views">7934</span>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+<!-- 2222222222222222222222 -->
+<!-- Заголовок-ссылка раздела -->
+  <h2 class="section-heading">
+    <a href="#" class="section-heading__link">История</a>
+  </h2>
+
+  <section class="news-four-desc">
+
+    <!-- Карточка 1 -->
+    <article class="news-four-desc__card">
+      <a href="#" class="news-four-desc__pic">
+        <img src="image1.jpg" alt="Недвижимость">
+      </a>
+      <div class="news-four-desc__body">
+        <div class="news-four-desc__top">
+          <a href="#" class="news-four-desc__cat">История</a>
+          <h3 class="news-four-desc__title">
+            <a href="#">Заголовок новости в сфере недвижимости</a>
+          </h3>
+          <p class="news-four-desc__text">
+            Краткое описание материала в две или три строки маленьким шрифтом для быстрого ознакомления с сутью статьи.
+          </p>
+        </div>
+        <div class="news-four-desc__meta">
+          <span class="news-four-desc__date">23.11.2026 11:45</span>
+          <span class="news-four-desc__views">3608</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Карточка 2 -->
+    <article class="news-four-desc__card">
+      <a href="#" class="news-four-desc__pic">
+        <img src="2-2.jpg" alt="Экономика">
+      </a>
+      <div class="news-four-desc__body">
+        <div class="news-four-desc__top">
+          <a href="#" class="news-four-desc__cat">История</a>
+          <h3 class="news-four-desc__title">
+            <a href="#">Заголовок экономической новости</a>
+          </h3>
+          <p class="news-four-desc__text">
+            Главное отличие полуострова от материка — в стоимости базовых продуктов и логистических издержках этой осенью.
+          </p>
+        </div>
+        <div class="news-four-desc__meta">
+          <span class="news-four-desc__date">23.11.2026 11:35</span>
+          <span class="news-four-desc__views">3683</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Карточка 3 -->
+    <article class="news-four-desc__card">
+      <a href="#" class="news-four-desc__pic">
+        <img src="image3.jpg" alt="Только факты">
+      </a>
+      <div class="news-four-desc__body">
+        <div class="news-four-desc__top">
+          <a href="#" class="news-four-desc__cat">История</a>
+          <h3 class="news-four-desc__title">
+            <a href="#">Информационный заголовок происшествий</a>
+          </h3>
+          <p class="news-four-desc__text">
+            Основной нагрузкой для подразделений спасателей за прошедшую неделю стала ликвидация возгораний в жилом секторе.
+          </p>
+        </div>
+        <div class="news-four-desc__meta">
+          <span class="news-four-desc__date">23.11.2026 11:31</span>
+          <span class="news-four-desc__views">3867</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Карточка 4 -->
+    <article class="news-four-desc__card">
+      <a href="#" class="news-four-desc__pic">
+        <img src="2-4.jpg" alt="Туризм">
+      </a>
+      <div class="news-four-desc__body">
+        <div class="news-four-desc__top">
+          <a href="#" class="news-four-desc__cat">История</a>
+          <h3 class="news-four-desc__title">
+            <a href="#">Заголовок материала о туризме</a>
+          </h3>
+          <p class="news-four-desc__text">
+            Как устроена новая программа поддержки гостиничного бизнеса и на какие субсидии могут рассчитывать отельеры.
+          </p>
+        </div>
+        <div class="news-four-desc__meta">
+          <span class="news-four-desc__date">21.11.2026 10:40</span>
+          <span class="news-four-desc__views">7934</span>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+<!-- 33333333333333333333333 -->
+ <!-- Заголовок-ссылка раздела -->
+  <h2 class="section-heading">
+    <a href="#" class="section-heading__link">Ресторанный критик</a>
+  </h2>
+
+  <section class="news-four-desc">
+
+    <!-- Карточка 1 -->
+    <article class="news-four-desc__card">
+      <a href="#" class="news-four-desc__pic">
+        <img src="3-1.jpg" alt="Недвижимость">
+      </a>
+      <div class="news-four-desc__body">
+        <div class="news-four-desc__top">
+          <a href="#" class="news-four-desc__cat">Ресторанный критик</a>
+          <h3 class="news-four-desc__title">
+            <a href="#">Заголовок новости в сфере недвижимости</a>
+          </h3>
+          <p class="news-four-desc__text">
+            Краткое описание материала в две или три строки маленьким шрифтом для быстрого ознакомления с сутью статьи.
+          </p>
+        </div>
+        <div class="news-four-desc__meta">
+          <span class="news-four-desc__date">23.11.2026 11:45</span>
+          <span class="news-four-desc__views">3608</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Карточка 2 -->
+    <article class="news-four-desc__card">
+      <a href="#" class="news-four-desc__pic">
+        <img src="3-2.jpg" alt="Экономика">
+      </a>
+      <div class="news-four-desc__body">
+        <div class="news-four-desc__top">
+          <a href="#" class="news-four-desc__cat">Ресторанный критик</a>
+          <h3 class="news-four-desc__title">
+            <a href="#">Заголовок экономической новости</a>
+          </h3>
+          <p class="news-four-desc__text">
+            Главное отличие полуострова от материка — в стоимости базовых продуктов и логистических издержках этой осенью.
+          </p>
+        </div>
+        <div class="news-four-desc__meta">
+          <span class="news-four-desc__date">23.11.2026 11:35</span>
+          <span class="news-four-desc__views">3683</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Карточка 3 -->
+    <article class="news-four-desc__card">
+      <a href="#" class="news-four-desc__pic">
+        <img src="3-3.jpg" alt="Только факты">
+      </a>
+      <div class="news-four-desc__body">
+        <div class="news-four-desc__top">
+          <a href="#" class="news-four-desc__cat">Ресторанный критик</a>
+          <h3 class="news-four-desc__title">
+            <a href="#">Информационный заголовок происшествий</a>
+          </h3>
+          <p class="news-four-desc__text">
+            Основной нагрузкой для подразделений спасателей за прошедшую неделю стала ликвидация возгораний в жилом секторе.
+          </p>
+        </div>
+        <div class="news-four-desc__meta">
+          <span class="news-four-desc__date">23.11.2026 11:31</span>
+          <span class="news-four-desc__views">3867</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Карточка 4 -->
+    <article class="news-four-desc__card">
+      <a href="#" class="news-four-desc__pic">
+        <img src="3-4.jpg" alt="Туризм">
+      </a>
+      <div class="news-four-desc__body">
+        <div class="news-four-desc__top">
+          <a href="#" class="news-four-desc__cat">Ресторанный критик</a>
+          <h3 class="news-four-desc__title">
+            <a href="#">Заголовок материала о туризме</a>
+          </h3>
+          <p class="news-four-desc__text">
+            Как устроена новая программа поддержки гостиничного бизнеса и на какие субсидии могут рассчитывать отельеры.
+          </p>
+        </div>
+        <div class="news-four-desc__meta">
+          <span class="news-four-desc__date">21.11.2026 10:40</span>
+          <span class="news-four-desc__views">7934</span>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+
+
+
+</div>
+
+</div>
+
+
+<!--***************************************************-->
+    </div>
+
+    <!--footer-->
+    <footer class="footer">
+            <div class="container footer__container">
+
+            <!-- 1 столбец -->
+                <div class="col footer__col-1">
+                    <ul class="footer__list">
+                        <li class="copyright">© 2014 - 2026 ruinformer.com</li>
+                        <li class="phone">+7(978) 082 28 83</li>
+                        <li class="mail">ruinformer@inbox.ru</li>
+                        
+                        
+                    </ul>
+                    <img src="https://ruinformer.com/application/maxsite/templates/newsinfo/images/18+.svg" alt="18+"><br><br>
+					<img src="https://ruinformer.com/application/maxsite/templates/newsinfo/images/informer.svg" width="200" style="margin:auto;">
+                </div>
+
+            <!-- 2 столбец -->
+                <div class="col footer__col-2">
+                    <div><b>Сетевое издание «Крымский новостной портал INFORMER»</b></div>
+
+                    <p>Зарегистрировано Федеральной службой по надзору в сфере связи, информационных технологий и массовых коммуникаций (Роскомнадзор) 05 марта 2015 года, свидетельство о регистрации Эл № ФС77-60943.</p>
+
+                    <p>Учредитель: ООО "Информ Медиа"</p>
+
+
+                    <p>Главный редактор Синицын А.В.</p>
+
+                    <p>Адрес: Россия. Республика Крым. 299053. Севастополь. Улица Руднева 15 кв.77</p>
+
+                    <p>Настоящий ресурс может содержать материалы 18+</p>
+                </div>
+
+            <!-- 3 столбец -->
+                <div class="col footer__col-3 modyfy__col-3">
+                    <div class="society footer__society">
+                        <a href="https://dzen.ru/informer" target="_blank" class="dzn"></a>
+                        <a class="tlgr" href="https://t.me/ruinformer" target="_blank"></a>
+                        <a class="rss" href="https://ruinformer.com/feed"></a>
+                    </div>
+                    <br>
+                    <a class="button" href="https://ruinformer.com/page/spisok-zapreshhennyh-organizacij-v-rf">список запрещенных в РФ организаций</a><br>
+                    <a class="button" href="https://ruinformer.com/page/politika-konfedencialnosti">политика конфиденциальности</a><br>
+                    
+                    <a class="button" href="https://ruinformer.com/page/pravovaja-informacija">правовая информация</a><br>
+                    <!--div class="image__col-3"></div-->
+
+
+
+
+                </div>
+
+            </div>
+    </footer>
+
+</body>
+</html>
